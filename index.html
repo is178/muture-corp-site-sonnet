@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>muture — 境界に立ち、変化をつなぐ</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">muture</a>
+      <button class="nav__hamburger" id="hamburger" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about">私たちについて</a></li>
+        <li><a href="#services">事業内容</a></li>
+        <li><a href="#approach">アプローチ</a></li>
+        <li><a href="#culture">カルチャー</a></li>
+        <li><a href="#careers">採用情報</a></li>
+        <li><a href="#contact" class="nav__cta">お問い合わせ</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg-gradient"></div>
+    <!-- 3D Blob Canvas -->
+    <canvas class="hero__canvas" id="blobCanvas"></canvas>
+
+    <div class="hero__content">
+      <span class="hero__label">境界に立つ、デザインの専門集団</span>
+      <h1 class="hero__heading">境界に立ち、<br>変化をつなぐ</h1>
+      <p class="hero__sub">
+        大企業の内側から、組織と社会の変革を共創する。<br>
+        丸井グループ × グッドパッチから生まれた<br>
+        デジタル・デザインのプロフェッショナル集団。
+      </p>
+      <div class="hero__cta-group">
+        <a href="#contact" class="btn btn--primary">お問い合わせ</a>
+        <a href="#careers" class="btn btn--ghost">採用情報を見る</a>
+      </div>
+    </div>
+
+    <!-- Floating blobs (CSS-driven) -->
+    <div class="blob blob--1" aria-hidden="true"></div>
+    <div class="blob blob--2" aria-hidden="true"></div>
+    <div class="blob blob--3" aria-hidden="true"></div>
+  </section>
+
+  <!-- ===================== SECTION DIVIDER ===================== -->
+  <div class="divider divider--pink-lavender" aria-hidden="true"></div>
+
+  <!-- ===================== VISION ===================== -->
+  <section class="vision" id="about">
+    <div class="container">
+      <div class="vision__inner fade-in">
+        <span class="section-label section-label--purple">Vision</span>
+        <h2 class="vision__heading">相利共生の未来を<br>実現する</h2>
+        <p class="vision__desc">
+          異なる生物が共に生活し、互いに恩恵を受け合う共生関係（Mutualism）。<br>
+          その美しい原理をメタファーに、わたしたちは企業と社会の<br>
+          相利共生を目指します。誰かの成功が、誰かの犠牲の上にあってはならない。
+        </p>
+
+        <!-- Clownfish illustration -->
+        <div class="vision__illustration" aria-label="クマノミとイソギンチャクのイラスト">
+          <svg class="vision__svg" viewBox="0 0 600 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="相利共生のイラスト：クマノミとイソギンチャク">
+            <!-- Anemone tentacles -->
+            <g class="anemone">
+              <ellipse cx="300" cy="290" rx="180" ry="30" fill="#F4C4B8" opacity="0.5"/>
+              <!-- Tentacles -->
+              <path d="M200 290 Q190 230 210 180 Q220 150 200 120" stroke="#F47B7B" stroke-width="8" stroke-linecap="round" fill="none" opacity="0.7"/>
+              <path d="M230 285 Q225 220 240 170 Q250 140 235 110" stroke="#F47B7B" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.8"/>
+              <path d="M260 282 Q258 215 268 165 Q275 135 262 105" stroke="#F47B7B" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.9"/>
+              <path d="M300 280 Q300 210 300 160 Q300 130 295 100" stroke="#F47B7B" stroke-width="11" stroke-linecap="round" fill="none"/>
+              <path d="M340 282 Q342 215 332 165 Q325 135 338 105" stroke="#F47B7B" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.9"/>
+              <path d="M370 285 Q375 220 360 170 Q350 140 365 110" stroke="#F47B7B" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.8"/>
+              <path d="M400 290 Q410 230 390 180 Q380 150 400 120" stroke="#F47B7B" stroke-width="8" stroke-linecap="round" fill="none" opacity="0.7"/>
+              <!-- Tip dots -->
+              <circle cx="200" cy="118" r="10" fill="#F47B7B" opacity="0.8"/>
+              <circle cx="234" cy="108" r="11" fill="#F4A29A" opacity="0.8"/>
+              <circle cx="261" cy="103" r="12" fill="#F47B7B" opacity="0.9"/>
+              <circle cx="295" cy="98" r="13" fill="#F4A29A"/>
+              <circle cx="339" cy="103" r="12" fill="#F47B7B" opacity="0.9"/>
+              <circle cx="366" cy="108" r="11" fill="#F4A29A" opacity="0.8"/>
+              <circle cx="401" cy="118" r="10" fill="#F47B7B" opacity="0.8"/>
+            </g>
+
+            <!-- Clownfish body -->
+            <g class="clownfish" transform="translate(270, 140)">
+              <!-- Body -->
+              <ellipse cx="30" cy="25" rx="42" ry="28" fill="#FF8C42"/>
+              <!-- White stripes -->
+              <ellipse cx="6" cy="25" rx="6" ry="24" fill="white" opacity="0.9"/>
+              <ellipse cx="34" cy="25" rx="5" ry="22" fill="white" opacity="0.9"/>
+              <!-- Dark outline stripes -->
+              <ellipse cx="6" cy="25" rx="4" ry="22" fill="none" stroke="#2A1A0A" stroke-width="1.5" opacity="0.4"/>
+              <ellipse cx="34" cy="25" rx="3" ry="20" fill="none" stroke="#2A1A0A" stroke-width="1.5" opacity="0.4"/>
+              <!-- Eye -->
+              <circle cx="62" cy="18" r="6" fill="white"/>
+              <circle cx="63" cy="18" r="3.5" fill="#1A1A1A"/>
+              <circle cx="64" cy="16" r="1.2" fill="white"/>
+              <!-- Tail fin -->
+              <path d="M-14 10 Q-38 0 -40 25 Q-38 50 -14 40 Z" fill="#FF8C42"/>
+              <path d="M-14 10 Q-38 0 -40 25 Q-38 50 -14 40 Z" stroke="#2A1A0A" stroke-width="1" opacity="0.3" fill="none"/>
+              <!-- Top fin -->
+              <path d="M10 0 Q25 -20 50 -15 Q55 -5 50 2" fill="#FF6B2B" opacity="0.8"/>
+              <!-- Bottom fin -->
+              <path d="M15 48 Q25 62 40 58 Q42 50 35 48 Z" fill="#FF6B2B" opacity="0.8"/>
+            </g>
+
+            <!-- Water ripple hint -->
+            <ellipse cx="300" cy="310" rx="220" ry="12" fill="#7BB8F4" opacity="0.15"/>
+          </svg>
+        </div>
+
+        <p class="vision__mutualism">
+          <strong>Mutualism（相利共生）</strong>とは、異なる種が互いに利益を受け合いながら共に生きること。<br>
+          クマノミとイソギンチャクのように、それぞれが自律しながら、共に輝く関係を。<br>
+          Mutureはその原理を組織と社会に宿すために存在します。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION DIVIDER ===================== -->
+  <div class="divider divider--lavender-white" aria-hidden="true"></div>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section class="services" id="services">
+    <div class="container">
+      <span class="section-label section-label--purple fade-in">Services</span>
+      <h2 class="section-heading fade-in">内側から変える、<br>3つの領域</h2>
+      <div class="services__grid fade-in">
+
+        <article class="service-card service-card--purple">
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="14" stroke="#7C5CFC" stroke-width="2"/><path d="M10 16h12M16 10v12" stroke="#7C5CFC" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="service-card__title">丸井グループ<br>DX推進</h3>
+          <p class="service-card__desc">
+            グループ全社横断の組織変革を内側から伴走。デジタルとデザインの力で、大企業の変革を本質から支えます。
+          </p>
+          <ul class="service-card__tags">
+            <li>組織変革</li>
+            <li>全社横断</li>
+            <li>伴走型支援</li>
+          </ul>
+        </article>
+
+        <article class="service-card service-card--coral">
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="4" y="4" width="24" height="24" rx="4" stroke="#F47B7B" stroke-width="2"/><path d="M10 16h12M16 10v12" stroke="#F47B7B" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="service-card__title">エンタープライズ<br>DX推進</h3>
+          <p class="service-card__desc">
+            大企業特有の構造的課題をひも解き、現場チームと一体となって変革を推進。外から助言するのではなく、内側から変えます。
+          </p>
+          <ul class="service-card__tags">
+            <li>構造改革</li>
+            <li>チーム変革</li>
+            <li>共創</li>
+          </ul>
+        </article>
+
+        <article class="service-card service-card--gray">
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M16 4L28 28H4L16 4Z" stroke="#888" stroke-width="2" stroke-linejoin="round"/><path d="M16 14v8M16 24v1" stroke="#888" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="service-card__title">ソーシャル<br>事業推進</h3>
+          <p class="service-card__desc">
+            ソーシャルセクターとの共創モデルで、社会課題の解決と企業変革をつなぎます。利益と社会的価値の両立を目指します。
+          </p>
+          <ul class="service-card__tags">
+            <li>社会共創</li>
+            <li>インパクト</li>
+            <li>サステナビリティ</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION DIVIDER ===================== -->
+  <div class="divider divider--white-beige" aria-hidden="true"></div>
+
+  <!-- ===================== APPROACH ===================== -->
+  <section class="approach" id="approach">
+    <div class="container">
+      <span class="section-label section-label--purple fade-in">Approach</span>
+      <h2 class="section-heading fade-in">現場と構造は、<br>別々に変えられない。</h2>
+      <p class="approach__desc fade-in">
+        多くの変革が失敗する理由は、構造改革と現場改革が分断されているから。<br>
+        Mutureは両方の視点を持ち、往復しながら組織の変革を推進します。
+      </p>
+
+      <div class="approach__diagram fade-in">
+        <!-- System Partner -->
+        <div class="approach__layer approach__layer--system">
+          <div class="approach__layer-content">
+            <span class="approach__layer-badge approach__layer-badge--blue">System Partner</span>
+            <h3 class="approach__layer-title">構造課題に向き合い、<br>組織全体を変える視点</h3>
+            <ul class="approach__layer-list">
+              <li>経営と現場をつなぐ戦略設計</li>
+              <li>組織の仕組みと制度の変革</li>
+              <li>変革の持続可能な仕掛けづくり</li>
+            </ul>
+          </div>
+          <div class="approach__layer-icon" aria-hidden="true">
+            <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+              <circle cx="40" cy="40" r="36" stroke="#7BB8F4" stroke-width="2" stroke-dasharray="4 4"/>
+              <circle cx="40" cy="40" r="24" fill="#7BB8F4" opacity="0.15"/>
+              <path d="M28 40h24M40 28v24" stroke="#7BB8F4" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Arrow connecting -->
+        <div class="approach__arrow fade-in" aria-hidden="true">
+          <svg class="approach__arrow-svg" viewBox="0 0 120 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Down arrow -->
+            <path d="M60 5 L60 35" stroke="#7C5CFC" stroke-width="2" stroke-linecap="round"/>
+            <path d="M50 28 L60 40 L70 28" stroke="#7C5CFC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- Up arrow -->
+            <path d="M60 75 L60 45" stroke="#F47B7B" stroke-width="2" stroke-linecap="round"/>
+            <path d="M50 52 L60 40 L70 52" stroke="#F47B7B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- Center label -->
+            <text x="60" y="44" text-anchor="middle" font-size="9" fill="#7C5CFC" font-family="Inter, sans-serif">往復</text>
+          </svg>
+        </div>
+
+        <!-- Team Partner -->
+        <div class="approach__layer approach__layer--team">
+          <div class="approach__layer-icon" aria-hidden="true">
+            <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+              <circle cx="40" cy="40" r="36" stroke="#F47B7B" stroke-width="2" stroke-dasharray="4 4"/>
+              <circle cx="40" cy="40" r="24" fill="#F47B7B" opacity="0.15"/>
+              <circle cx="40" cy="34" r="8" stroke="#F47B7B" stroke-width="2.5"/>
+              <path d="M22 58 Q40 48 58 58" stroke="#F47B7B" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="approach__layer-content">
+            <span class="approach__layer-badge approach__layer-badge--coral">Team Partner</span>
+            <h3 class="approach__layer-title">現場の挑戦に寄り添い、<br>成果をともにつくる視点</h3>
+            <ul class="approach__layer-list">
+              <li>現場チームへの深い入り込み</li>
+              <li>プロトタイピングと検証の反復</li>
+              <li>チームの自律的な成長の支援</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="approach__note fade-in">
+        <p>「境界に立つ」とは、外部コンサルタントでも内部メンバーでもない、<br>
+        その両方の視点を行き来できるポジションに立つこと。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION DIVIDER ===================== -->
+  <div class="divider divider--beige-lavender" aria-hidden="true"></div>
+
+  <!-- ===================== VALUES ===================== -->
+  <section class="values" id="values">
+    <div class="container">
+      <span class="section-label section-label--purple fade-in">Values</span>
+      <h2 class="section-heading fade-in">わたしたちが大切にすること</h2>
+      <p class="values__intro fade-in">3つの価値は、独立しながらも互いに交わり、重なる部分に本質が宿る。</p>
+
+      <!-- Venn Diagram -->
+      <div class="venn fade-in" role="img" aria-label="3つのバリューを表すベン図：均衡・包摂・循環">
+        <svg class="venn__svg" viewBox="0 0 560 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Circle 1: Balance (top center) -->
+          <circle cx="280" cy="150" r="130" stroke="#7C5CFC" stroke-width="2" fill="#7C5CFC" fill-opacity="0.06"/>
+          <!-- Circle 2: Inclusion (bottom left) -->
+          <circle cx="195" cy="290" r="130" stroke="#7C5CFC" stroke-width="2" fill="#7C5CFC" fill-opacity="0.06"/>
+          <!-- Circle 3: Circulation (bottom right) -->
+          <circle cx="365" cy="290" r="130" stroke="#7C5CFC" stroke-width="2" fill="#7C5CFC" fill-opacity="0.06"/>
+
+          <!-- Labels -->
+          <!-- Balance -->
+          <text x="280" y="85" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="18" font-weight="700" fill="#3D2C8D">均衡</text>
+          <text x="280" y="108" text-anchor="middle" font-family="'Inter', sans-serif" font-size="11" fill="#7C5CFC">Balance</text>
+          <text x="280" y="128" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="10" fill="#5A4A7A" opacity="0.9">互いの本質に敬意をはらい</text>
+          <text x="280" y="143" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="10" fill="#5A4A7A" opacity="0.9">すこやかな関係を築く</text>
+
+          <!-- Inclusion -->
+          <text x="140" y="330" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="18" font-weight="700" fill="#3D2C8D">包摂</text>
+          <text x="140" y="353" text-anchor="middle" font-family="'Inter', sans-serif" font-size="11" fill="#7C5CFC">Inclusion</text>
+          <text x="140" y="373" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="10" fill="#5A4A7A" opacity="0.9">個を解き放ち　多彩な文化を</text>
+          <text x="140" y="388" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="10" fill="#5A4A7A" opacity="0.9">育む環境を共に創る</text>
+
+          <!-- Circulation -->
+          <text x="420" y="330" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="18" font-weight="700" fill="#3D2C8D">循環</text>
+          <text x="420" y="353" text-anchor="middle" font-family="'Inter', sans-serif" font-size="11" fill="#7C5CFC">Circulation</text>
+          <text x="420" y="373" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="10" fill="#5A4A7A" opacity="0.9">よどみない変化を創り</text>
+          <text x="420" y="388" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="10" fill="#5A4A7A" opacity="0.9">知性と感性をめぐらせる</text>
+
+          <!-- Center overlap dot -->
+          <circle cx="280" cy="248" r="16" fill="#7C5CFC" fill-opacity="0.25"/>
+          <circle cx="280" cy="248" r="8" fill="#7C5CFC" fill-opacity="0.5"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION DIVIDER ===================== -->
+  <div class="divider divider--lavender-white" aria-hidden="true"></div>
+
+  <!-- ===================== SUPPORT THEMES ===================== -->
+  <section class="support" id="support">
+    <div class="container">
+      <span class="section-label section-label--purple fade-in">Support Themes</span>
+      <h2 class="section-heading fade-in">支援テーマ</h2>
+      <p class="support__desc fade-in">構造の改革と現場の改革、その両面から組織変革を推進します。</p>
+
+      <div class="support__grid fade-in">
+
+        <article class="support-card">
+          <div class="support-card__top">
+            <div class="support-card__icon-wrap">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="2" y="2" width="24" height="24" rx="3" stroke="#7C5CFC" stroke-width="1.5"/><path d="M8 14h12M14 8v12" stroke="#7C5CFC" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="support-card__title">プロダクト開発<br>組織支援</h3>
+          </div>
+          <div class="support-card__cols">
+            <div class="support-card__col">
+              <span class="support-card__col-label support-card__col-label--system">構造の改革</span>
+              <ul>
+                <li>プロダクト開発プロセスの設計</li>
+                <li>チームトポロジーの最適化</li>
+                <li>意思決定フローの改善</li>
+              </ul>
+            </div>
+            <div class="support-card__col">
+              <span class="support-card__col-label support-card__col-label--team">現場の改革</span>
+              <ul>
+                <li>アジャイル実践の定着支援</li>
+                <li>プロダクトマネジメント強化</li>
+                <li>チームの心理的安全性向上</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="support-card">
+          <div class="support-card__top">
+            <div class="support-card__icon-wrap">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="12" stroke="#7C5CFC" stroke-width="1.5"/><path d="M9 14c0-2.76 2.24-5 5-5s5 2.24 5 5-2.24 5-5 5" stroke="#7C5CFC" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="support-card__title">デザイン<br>組織支援</h3>
+          </div>
+          <div class="support-card__cols">
+            <div class="support-card__col">
+              <span class="support-card__col-label support-card__col-label--system">構造の改革</span>
+              <ul>
+                <li>デザイン組織の戦略的配置</li>
+                <li>デザインシステムの構築</li>
+                <li>デザイン評価基準の策定</li>
+              </ul>
+            </div>
+            <div class="support-card__col">
+              <span class="support-card__col-label support-card__col-label--team">現場の改革</span>
+              <ul>
+                <li>ユーザーリサーチ実践の定着</li>
+                <li>デザイン品質の底上げ</li>
+                <li>デザイナーの越境支援</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="support-card">
+          <div class="support-card__top">
+            <div class="support-card__icon-wrap">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 3L25 20H3L14 3Z" stroke="#7C5CFC" stroke-width="1.5" stroke-linejoin="round"/><path d="M14 11v5M14 18v1" stroke="#7C5CFC" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="support-card__title">新規事業開発<br>組織支援</h3>
+          </div>
+          <div class="support-card__cols">
+            <div class="support-card__col">
+              <span class="support-card__col-label support-card__col-label--system">構造の改革</span>
+              <ul>
+                <li>新規事業の組織設計</li>
+                <li>ガバナンスと権限移譲</li>
+                <li>成果指標の再設計</li>
+              </ul>
+            </div>
+            <div class="support-card__col">
+              <span class="support-card__col-label support-card__col-label--team">現場の改革</span>
+              <ul>
+                <li>リーンスタートアップの実践</li>
+                <li>顧客インタビューの内製化</li>
+                <li>プロトタイプ文化の醸成</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION DIVIDER ===================== -->
+  <div class="divider divider--white-pink" aria-hidden="true"></div>
+
+  <!-- ===================== CULTURE ===================== -->
+  <section class="culture" id="culture">
+    <div class="container">
+      <span class="section-label section-label--purple fade-in">Culture</span>
+      <h2 class="section-heading fade-in">組織を超えて、<br>社会とつながる。</h2>
+      <p class="culture__desc fade-in">
+        Mutureは、知とやさしさをオープンに循環させます。<br>
+        カンファレンスや勉強会、フィールドワーク、コミュニティ活動を通じて<br>
+        ナレッジをオープンソース化し、社会全体の変革を後押しします。
+      </p>
+
+      <!-- Photo grid (illustrated placeholders) -->
+      <div class="culture__grid fade-in">
+        <div class="culture-photo culture-photo--large" aria-label="カンファレンスの様子">
+          <div class="culture-photo__inner" style="background: linear-gradient(135deg, #E8D5FF 0%, #C4DEFF 100%);">
+            <svg width="60" height="60" viewBox="0 0 60 60" fill="none"><rect x="10" y="18" width="40" height="28" rx="3" stroke="#7C5CFC" stroke-width="2"/><path d="M20 46v4M40 46v4M18 50h24" stroke="#7C5CFC" stroke-width="2" stroke-linecap="round"/><rect x="18" y="24" width="24" height="14" rx="2" fill="#7C5CFC" opacity="0.2"/></svg>
+            <span>カンファレンス</span>
+          </div>
+        </div>
+        <div class="culture-photo" aria-label="コミュニティの様子">
+          <div class="culture-photo__inner" style="background: linear-gradient(135deg, #FFD5D5 0%, #FFE8C4 100%);">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><circle cx="16" cy="18" r="7" stroke="#F47B7B" stroke-width="2"/><circle cx="32" cy="18" r="7" stroke="#F47B7B" stroke-width="2"/><path d="M4 40c0-6.627 5.373-12 12-12h16c6.627 0 12 5.373 12 12" stroke="#F47B7B" stroke-width="2" stroke-linecap="round"/></svg>
+            <span>コミュニティ</span>
+          </div>
+        </div>
+        <div class="culture-photo" aria-label="フィールドワークの様子">
+          <div class="culture-photo__inner" style="background: linear-gradient(135deg, #D5F4E8 0%, #D5EEF4 100%);">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><path d="M24 6l4 12h12l-10 8 4 12-10-8-10 8 4-12L8 18h12Z" stroke="#3DBBAB" stroke-width="2" stroke-linejoin="round"/></svg>
+            <span>フィールドワーク</span>
+          </div>
+        </div>
+        <div class="culture-photo" aria-label="オフィスの様子">
+          <div class="culture-photo__inner" style="background: linear-gradient(135deg, #E8E0FF 0%, #F0E8FF 100%);">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><rect x="8" y="12" width="32" height="28" rx="3" stroke="#7C5CFC" stroke-width="2"/><path d="M16 40V28h16v12" stroke="#7C5CFC" stroke-width="2"/><rect x="20" y="20" width="8" height="6" rx="1" stroke="#7C5CFC" stroke-width="1.5"/></svg>
+            <span>オフィス</span>
+          </div>
+        </div>
+        <div class="culture-photo" aria-label="勉強会の様子">
+          <div class="culture-photo__inner" style="background: linear-gradient(135deg, #FFF0D5 0%, #FFE8D5 100%);">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><path d="M8 12h32v24H8z" rx="2" stroke="#F4A14A" stroke-width="2"/><path d="M16 20h16M16 26h10" stroke="#F4A14A" stroke-width="2" stroke-linecap="round"/><path d="M8 36l8-8 6 6 8-10 10 12H8z" fill="#F4A14A" opacity="0.2"/></svg>
+            <span>勉強会</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="culture__opensource fade-in">
+        <div class="culture__opensource-icon" aria-hidden="true">
+          <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" stroke="#7C5CFC" stroke-width="1.5"/><path d="M20 10v20M10 20h20" stroke="#7C5CFC" stroke-width="1.5" stroke-linecap="round"/><circle cx="20" cy="20" r="5" fill="#7C5CFC" opacity="0.3"/></svg>
+        </div>
+        <div>
+          <h3 class="culture__opensource-title">ナレッジのオープンソース化</h3>
+          <p class="culture__opensource-desc">
+            Mutureが現場で学んだ知識や方法論を、ブログ・Podcast・イベントを通じてオープンに発信。
+            組織変革の知をコモンズとして循環させることが、社会全体の変革につながると信じています。
+          </p>
+          <div class="culture__media-links">
+            <a href="#" class="media-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              note
+            </a>
+            <a href="#" class="media-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/><path d="M8 11.857A4 4 0 0 1 16 11.857V16a4 4 0 0 1-8 0v-4.143z" stroke="currentColor" stroke-width="1.5"/><path d="M8 12h8" stroke="currentColor" stroke-width="1.5"/></svg>
+              Podcast
+            </a>
+            <a href="#" class="media-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M22.54 6.42A2.78 2.78 0 0 0 20.6 4.46C18.88 4 12 4 12 4s-6.88 0-8.6.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.4 19.54C5.12 20 12 20 12 20s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-1.94A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z" stroke="currentColor" stroke-width="1.5"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              YouTube
+            </a>
+            <a href="#" class="media-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 4l16 8-16 8V4z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              X (Twitter)
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CAREERS CTA ===================== -->
+  <section class="careers" id="careers">
+    <div class="careers__gradient" aria-hidden="true"></div>
+    <div class="careers__blob-1" aria-hidden="true"></div>
+    <div class="careers__blob-2" aria-hidden="true"></div>
+    <div class="container careers__inner">
+      <span class="section-label section-label--white fade-in">Join Us</span>
+      <h2 class="careers__heading fade-in">
+        境界にとらわれず、<br>
+        価値創出に向けて<br>
+        越境する仲間を求めています。
+      </h2>
+      <p class="careers__desc fade-in">
+        職種の枠を超え、企業と社会の変革を共に推し進める。<br>
+        そんなキャリアパスを、一緒に切り開きませんか。
+      </p>
+
+      <div class="careers__roles fade-in">
+        <span class="role-badge">デザイナー</span>
+        <span class="role-badge">プロダクトマネージャー</span>
+        <span class="role-badge">アジャイルコーチ</span>
+        <span class="role-badge">エンジニア</span>
+        <span class="role-badge">UXリサーチャー</span>
+        <span class="role-badge">事業開発</span>
+      </div>
+
+      <a href="#contact" class="btn btn--white fade-in">採用情報はこちら</a>
+    </div>
+  </section>
+
+  <!-- ===================== COMPANY INFO ===================== -->
+  <section class="company" id="company">
+    <div class="container">
+      <span class="section-label section-label--purple fade-in">Company</span>
+      <h2 class="section-heading fade-in">会社情報</h2>
+
+      <div class="company__layout fade-in">
+        <table class="company__table">
+          <tbody>
+            <tr>
+              <th>会社名</th>
+              <td>株式会社Muture（ミューチュア）</td>
+            </tr>
+            <tr>
+              <th>設立</th>
+              <td>2022年</td>
+            </tr>
+            <tr>
+              <th>所在地</th>
+              <td>〒160-0023 東京都新宿区西新宿</td>
+            </tr>
+            <tr>
+              <th>代表者</th>
+              <td>代表取締役 氏名</td>
+            </tr>
+            <tr>
+              <th>事業内容</th>
+              <td>デジタル・デザインを活用した組織変革支援</td>
+            </tr>
+            <tr>
+              <th>連絡先</th>
+              <td><a href="mailto:info@muture.jp">info@muture.jp</a></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="company__partners">
+          <p class="company__partners-label">パートナー企業</p>
+          <div class="company__partners-logos">
+            <!-- Marui logo placeholder -->
+            <div class="partner-logo" aria-label="丸井グループ">
+              <svg viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="120" height="40" rx="4" fill="none"/>
+                <text x="60" y="26" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="14" font-weight="700" fill="#1A1A1A">丸井グループ</text>
+              </svg>
+            </div>
+            <div class="partner-divider" aria-hidden="true">×</div>
+            <!-- Goodpatch logo placeholder -->
+            <div class="partner-logo" aria-label="グッドパッチ">
+              <svg viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="120" height="40" rx="4" fill="none"/>
+                <text x="60" y="26" text-anchor="middle" font-family="'Inter', sans-serif" font-size="14" font-weight="600" fill="#1A1A1A">Goodpatch</text>
+              </svg>
+            </div>
+          </div>
+          <p class="company__jv-note">丸井グループ × グッドパッチのジョイントベンチャー</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <span class="section-label section-label--purple fade-in">Contact</span>
+      <h2 class="section-heading fade-in">お問い合わせ</h2>
+      <p class="contact__desc fade-in">
+        組織変革の壁を一緒に越えませんか。まずは気軽にお話しください。
+      </p>
+      <form class="contact__form fade-in" action="#" method="post" aria-label="お問い合わせフォーム">
+        <div class="form__row">
+          <div class="form__field">
+            <label for="name">お名前 <span aria-hidden="true">*</span></label>
+            <input type="text" id="name" name="name" required placeholder="山田 太郎" />
+          </div>
+          <div class="form__field">
+            <label for="company">会社名</label>
+            <input type="text" id="company" name="company" placeholder="株式会社〇〇" />
+          </div>
+        </div>
+        <div class="form__field">
+          <label for="email">メールアドレス <span aria-hidden="true">*</span></label>
+          <input type="email" id="email" name="email" required placeholder="your@email.com" />
+        </div>
+        <div class="form__field">
+          <label for="inquiry">お問い合わせ内容 <span aria-hidden="true">*</span></label>
+          <textarea id="inquiry" name="inquiry" required rows="5" placeholder="組織変革の課題、ご質問など、お気軽にお知らせください。"></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary">送信する</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__top">
+        <a href="#" class="footer__logo">muture</a>
+        <nav class="footer__nav" aria-label="フッターナビゲーション">
+          <ul>
+            <li><a href="#about">私たちについて</a></li>
+            <li><a href="#services">事業内容</a></li>
+            <li><a href="#approach">アプローチ</a></li>
+            <li><a href="#culture">カルチャー</a></li>
+            <li><a href="#careers">採用情報</a></li>
+            <li><a href="#contact">お問い合わせ</a></li>
+          </ul>
+        </nav>
+        <div class="footer__sns" aria-label="SNSリンク">
+          <!-- X -->
+          <a href="#" aria-label="X（旧Twitter）" class="sns-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 4l16 16M20 4L4 20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </a>
+          <!-- note -->
+          <a href="#" aria-label="note" class="sns-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M8 8h8M8 12h6M8 16h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </a>
+          <!-- Podcast -->
+          <a href="#" aria-label="Podcast" class="sns-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="11" r="4" stroke="currentColor" stroke-width="1.5"/><path d="M6 11C6 7.686 8.686 5 12 5s6 2.686 6 6c0 4-6 10-6 10S6 15 6 11z" stroke="currentColor" stroke-width="1.5"/></svg>
+          </a>
+          <!-- YouTube -->
+          <a href="#" aria-label="YouTube" class="sns-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M22.54 6.42A2.78 2.78 0 0 0 20.6 4.46C18.88 4 12 4 12 4s-6.88 0-8.6.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.4 19.54C5.12 20 12 20 12 20s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-1.94A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z" stroke="currentColor" stroke-width="1.5"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2024 Muture Inc. All rights reserved.</p>
+        <div class="footer__legal">
+          <a href="#">プライバシーポリシー</a>
+          <a href="#">利用規約</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
